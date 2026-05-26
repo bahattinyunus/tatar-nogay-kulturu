@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/main_banner.png" alt="Tatar-Nogay Kültürü" width="100%">
+</p>
+
 # 🐎 Tatar-Nogay Kültürü: Deşt-i Kıpçak'ın Seslenişi
 
 > *"Dilde, fikirde, işte birlik!"*
@@ -28,6 +32,10 @@ Bozkır kültürü, dünya tarihinin sadece bir parçası değil, bizzat o tarih
 ---
 
 ## 🏛️ Tarihsel Arka Plan ve Altın Orda Mirası
+
+<p align="center">
+  <img src="./assets/history_banner.png" alt="Altın Orda ve Deşt-i Kıpçak Haritası" width="100%">
+</p>
 
 Deşt-i Kıpçak (Kıpçak Bozkırı), Karadeniz'in kuzeyinden İrtiş Nehri'ne kadar uzanan devasa bir coğrafyanın adıdır. 
 
@@ -87,6 +95,10 @@ Tüm Kıpçak boylarının (Tatarlar, Nogaylar, Kazaklar, Karakalpaklar) ortak k
 ---
 
 ## 🎶 Kültür, Sanat ve Müzik
+
+<p align="center">
+  <img src="./assets/culture_banner.png" alt="Geleneksel Göçebe Çadırı" width="100%">
+</p>
 
 Bozkır medeniyetinin ruhu, sözlü gelenekte ve geleneksel çalgılarda yatar.
 
