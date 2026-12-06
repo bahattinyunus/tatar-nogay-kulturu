@@ -150,3 +150,7 @@ Bozkırın ateşi bilgiyle, paylaşımla harlanır.
 
 ## 📜 Lisans (License)
 Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak sunulmuştur. Bilgi paylaştıkça çoğalır; içerikleri, atalarımızın hatırasına saygı duyarak dilediğiniz gibi kullanabilir, paylaşabilir ve geliştirebilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
